@@ -1,0 +1,3528 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.7",
+  "serialNumber": "urn:uuid:c92683b5-15a8-4ef5-93f0-b6e05a1001ad",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-08T15:24:23+00:00",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "manufacturer": {
+            "name": "Aqua Security Software Ltd."
+          },
+          "group": "aquasecurity",
+          "name": "trivy",
+          "version": "0.76.2"
+        }
+      ]
+    },
+    "component": {
+      "bom-ref": "b0a7506e-c2d1-4261-baa0-07f558c8f1f4",
+      "type": "application",
+      "name": "/work",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:SchemaVersion",
+          "value": "2"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "0f1f314b-28c4-42fe-9a34-b0aa634ce16d",
+      "type": "library",
+      "name": "tslib",
+      "version": "2.5.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "0BSD"
+          }
+        }
+      ],
+      "purl": "pkg:npm/tslib@2.5.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "tslib@2.5.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "yarn"
+        }
+      ]
+    },
+    {
+      "bom-ref": "14e07c01-72f7-496b-a798-e4c4ccc5c0c8",
+      "type": "library",
+      "name": "zone.js",
+      "version": "0.11.8",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/zone.js@0.11.8",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "zone.js@0.11.8"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "yarn"
+        }
+      ]
+    },
+    {
+      "bom-ref": "19d08907-cc15-4e42-b894-941911235037",
+      "type": "library",
+      "name": "rxjs",
+      "version": "7.5.7",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:npm/rxjs@7.5.7",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "rxjs@7.5.7"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "yarn"
+        }
+      ]
+    },
+    {
+      "bom-ref": "26d45268-16ca-463f-8dfe-66b26988ab05",
+      "type": "library",
+      "group": "@angular",
+      "name": "common",
+      "version": "14.2.12",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40angular/common@14.2.12",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "@angular/common@14.2.12"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "yarn"
+        }
+      ]
+    },
+    {
+      "bom-ref": "36186a77-53f7-4dd5-8b0d-70df41170bf3",
+      "type": "library",
+      "group": "@angular",
+      "name": "core",
+      "version": "14.2.12",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40angular/core@14.2.12",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "@angular/core@14.2.12"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "yarn"
+        }
+      ]
+    },
+    {
+      "bom-ref": "4088cf34-4fe9-4bdd-ba05-7b9cfb8a6b55",
+      "type": "library",
+      "group": "@angular",
+      "name": "common",
+      "version": "14.2.12",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40angular/common@14.2.12",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "@angular/common@14.2.12"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "bom-ref": "422fd68d-7479-4056-b34c-fedfea70fb0c",
+      "type": "library",
+      "group": "@angular",
+      "name": "platform-browser",
+      "version": "14.2.12",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40angular/platform-browser@14.2.12",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "@angular/platform-browser@14.2.12"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "bom-ref": "45bd3d3a-0287-4a78-b0bb-c1a4deba50a0",
+      "type": "library",
+      "group": "@angular",
+      "name": "router",
+      "version": "14.2.12",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40angular/router@14.2.12",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "@angular/router@14.2.12"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "yarn"
+        }
+      ]
+    },
+    {
+      "bom-ref": "533df078-a013-4d30-824f-8ecb16ffe106",
+      "type": "library",
+      "group": "@angular",
+      "name": "router",
+      "version": "14.2.12",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40angular/router@14.2.12",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "@angular/router@14.2.12"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "bom-ref": "5eeae35c-1fd0-4a0e-8cd0-b2986383c44d",
+      "type": "library",
+      "group": "@angular",
+      "name": "platform-browser",
+      "version": "14.2.12",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40angular/platform-browser@14.2.12",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "@angular/platform-browser@14.2.12"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "yarn"
+        }
+      ]
+    },
+    {
+      "bom-ref": "600b5660-4cab-4044-b0b2-8ce99d3c84e8",
+      "type": "library",
+      "name": "bootstrap",
+      "version": "5.2.3",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/bootstrap@5.2.3",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "bootstrap@5.2.3"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "bom-ref": "6046510d-8ab4-40af-80d4-29511ba6ebba",
+      "type": "library",
+      "name": "tslib",
+      "version": "2.5.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "0BSD"
+          }
+        }
+      ],
+      "purl": "pkg:npm/tslib@2.5.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "tslib@2.5.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "bom-ref": "60563dc0-b4b0-4d63-b375-e28c3f2138c3",
+      "type": "library",
+      "name": "rxjs",
+      "version": "7.5.7",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:npm/rxjs@7.5.7",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "rxjs@7.5.7"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "bom-ref": "6faee94f-c645-44a6-a56f-bbbb861d51ca",
+      "type": "library",
+      "name": "zone.js",
+      "version": "0.11.8",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/zone.js@0.11.8",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "zone.js@0.11.8"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "bom-ref": "8222c193-bfc8-48cc-afec-05c392973d35",
+      "type": "library",
+      "group": "@angular",
+      "name": "platform-browser-dynamic",
+      "version": "14.2.12",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40angular/platform-browser-dynamic@14.2.12",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "@angular/platform-browser-dynamic@14.2.12"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "bom-ref": "86fdf46e-bfd1-42ec-95f8-5709157da596",
+      "type": "library",
+      "name": "bootstrap",
+      "version": "5.2.3",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/bootstrap@5.2.3",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "bootstrap@5.2.3"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "yarn"
+        }
+      ]
+    },
+    {
+      "bom-ref": "8d105353-e137-4b0a-b7d8-65ffeed74966",
+      "type": "library",
+      "group": "@angular",
+      "name": "forms",
+      "version": "14.2.12",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40angular/forms@14.2.12",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "@angular/forms@14.2.12"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "yarn"
+        }
+      ]
+    },
+    {
+      "bom-ref": "944e1542-392e-4c62-8118-6011771a6833",
+      "type": "application",
+      "name": "yarn.lock",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "yarn"
+        }
+      ]
+    },
+    {
+      "bom-ref": "9c339b0c-259d-47ad-93d8-6fadadd61f3e",
+      "type": "library",
+      "group": "@angular",
+      "name": "compiler",
+      "version": "14.2.12",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40angular/compiler@14.2.12",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "@angular/compiler@14.2.12"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "yarn"
+        }
+      ]
+    },
+    {
+      "bom-ref": "a146417b-5e66-4d18-ad26-3cb6cb44c787",
+      "type": "library",
+      "group": "@angular",
+      "name": "animations",
+      "version": "14.2.12",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40angular/animations@14.2.12",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "@angular/animations@14.2.12"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "yarn"
+        }
+      ]
+    },
+    {
+      "bom-ref": "b9445f15-7ba2-4158-a610-4d4d27126f2f",
+      "type": "library",
+      "group": "@popperjs",
+      "name": "core",
+      "version": "2.11.6",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40popperjs/core@2.11.6",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "@popperjs/core@2.11.6"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "yarn"
+        }
+      ]
+    },
+    {
+      "bom-ref": "bc581015-219f-42a6-b890-f6cfeb1e479d",
+      "type": "library",
+      "group": "@angular",
+      "name": "forms",
+      "version": "14.2.12",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40angular/forms@14.2.12",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "@angular/forms@14.2.12"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "bom-ref": "ce31d757-45fa-4981-987e-75845579aa0b",
+      "type": "application",
+      "name": "package-lock.json",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "bom-ref": "d8b13dca-18b8-49b2-99d4-d629bd0a2e4e",
+      "type": "library",
+      "group": "@angular",
+      "name": "compiler",
+      "version": "14.2.12",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40angular/compiler@14.2.12",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "@angular/compiler@14.2.12"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "bom-ref": "dcbedb6e-54e1-43d3-a8da-0b16fd977043",
+      "type": "library",
+      "group": "@angular",
+      "name": "core",
+      "version": "14.2.12",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40angular/core@14.2.12",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "@angular/core@14.2.12"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "bom-ref": "e1a8255b-62de-4424-9c4b-4071fde583b9",
+      "type": "library",
+      "group": "@angular",
+      "name": "animations",
+      "version": "14.2.12",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40angular/animations@14.2.12",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "@angular/animations@14.2.12"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "bom-ref": "e84482a3-18e9-4537-b725-db700feeadaf",
+      "type": "library",
+      "group": "@angular",
+      "name": "platform-browser-dynamic",
+      "version": "14.2.12",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40angular/platform-browser-dynamic@14.2.12",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "@angular/platform-browser-dynamic@14.2.12"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "yarn"
+        }
+      ]
+    },
+    {
+      "bom-ref": "eb6bf8b2-cd53-4d7e-bbf8-92be62ad0021",
+      "type": "library",
+      "group": "@popperjs",
+      "name": "core",
+      "version": "2.11.6",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40popperjs/core@2.11.6",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "@popperjs/core@2.11.6"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/debug@3.2.7",
+      "type": "library",
+      "name": "debug",
+      "version": "3.2.7",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/debug@3.2.7",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "debug@3.2.7"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "yarn"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/encoding@0.1.13",
+      "type": "library",
+      "name": "encoding",
+      "version": "0.1.13",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/encoding@0.1.13",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "encoding@0.1.13"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "yarn"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/errno@0.1.8",
+      "type": "library",
+      "name": "errno",
+      "version": "0.1.8",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/errno@0.1.8",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "errno@0.1.8"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "yarn"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/esbuild-windows-64@0.15.5",
+      "type": "library",
+      "name": "esbuild-windows-64",
+      "version": "0.15.5",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/esbuild-windows-64@0.15.5",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "esbuild-windows-64@0.15.5"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "yarn"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/esbuild@0.15.5",
+      "type": "library",
+      "name": "esbuild",
+      "version": "0.15.5",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/esbuild@0.15.5",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "esbuild@0.15.5"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "yarn"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/image-size@0.5.5",
+      "type": "library",
+      "name": "image-size",
+      "version": "0.5.5",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/image-size@0.5.5",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "image-size@0.5.5"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "yarn"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/make-dir@2.1.0",
+      "type": "library",
+      "name": "make-dir",
+      "version": "2.1.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/make-dir@2.1.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "make-dir@2.1.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "yarn"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/needle@3.2.0",
+      "type": "library",
+      "name": "needle",
+      "version": "3.2.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/needle@3.2.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "needle@3.2.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "yarn"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/pify@4.0.1",
+      "type": "library",
+      "name": "pify",
+      "version": "4.0.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/pify@4.0.1",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "pify@4.0.1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "yarn"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/prr@1.0.1",
+      "type": "library",
+      "name": "prr",
+      "version": "1.0.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/prr@1.0.1",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "prr@1.0.1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "yarn"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/semver@5.7.1",
+      "type": "library",
+      "name": "semver",
+      "version": "5.7.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "ISC"
+          }
+        }
+      ],
+      "purl": "pkg:npm/semver@5.7.1",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "semver@5.7.1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "yarn"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/shopping-app@0.0.0",
+      "type": "library",
+      "name": "shopping-app",
+      "version": "0.0.0",
+      "purl": "pkg:npm/shopping-app@0.0.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "shopping-app@0.0.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "yarn"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/tslib@2.4.0",
+      "type": "library",
+      "name": "tslib",
+      "version": "2.4.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "0BSD"
+          }
+        }
+      ],
+      "purl": "pkg:npm/tslib@2.4.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "tslib@2.4.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "yarn"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "0f1f314b-28c4-42fe-9a34-b0aa634ce16d",
+      "dependsOn": []
+    },
+    {
+      "ref": "14e07c01-72f7-496b-a798-e4c4ccc5c0c8",
+      "dependsOn": [
+        "0f1f314b-28c4-42fe-9a34-b0aa634ce16d"
+      ]
+    },
+    {
+      "ref": "19d08907-cc15-4e42-b894-941911235037",
+      "dependsOn": [
+        "0f1f314b-28c4-42fe-9a34-b0aa634ce16d"
+      ]
+    },
+    {
+      "ref": "26d45268-16ca-463f-8dfe-66b26988ab05",
+      "dependsOn": [
+        "0f1f314b-28c4-42fe-9a34-b0aa634ce16d"
+      ]
+    },
+    {
+      "ref": "36186a77-53f7-4dd5-8b0d-70df41170bf3",
+      "dependsOn": [
+        "0f1f314b-28c4-42fe-9a34-b0aa634ce16d"
+      ]
+    },
+    {
+      "ref": "4088cf34-4fe9-4bdd-ba05-7b9cfb8a6b55",
+      "dependsOn": [
+        "6046510d-8ab4-40af-80d4-29511ba6ebba",
+        "60563dc0-b4b0-4d63-b375-e28c3f2138c3",
+        "dcbedb6e-54e1-43d3-a8da-0b16fd977043"
+      ]
+    },
+    {
+      "ref": "422fd68d-7479-4056-b34c-fedfea70fb0c",
+      "dependsOn": [
+        "4088cf34-4fe9-4bdd-ba05-7b9cfb8a6b55",
+        "6046510d-8ab4-40af-80d4-29511ba6ebba",
+        "dcbedb6e-54e1-43d3-a8da-0b16fd977043",
+        "e1a8255b-62de-4424-9c4b-4071fde583b9"
+      ]
+    },
+    {
+      "ref": "45bd3d3a-0287-4a78-b0bb-c1a4deba50a0",
+      "dependsOn": [
+        "0f1f314b-28c4-42fe-9a34-b0aa634ce16d"
+      ]
+    },
+    {
+      "ref": "533df078-a013-4d30-824f-8ecb16ffe106",
+      "dependsOn": [
+        "4088cf34-4fe9-4bdd-ba05-7b9cfb8a6b55",
+        "422fd68d-7479-4056-b34c-fedfea70fb0c",
+        "6046510d-8ab4-40af-80d4-29511ba6ebba",
+        "60563dc0-b4b0-4d63-b375-e28c3f2138c3",
+        "dcbedb6e-54e1-43d3-a8da-0b16fd977043"
+      ]
+    },
+    {
+      "ref": "5eeae35c-1fd0-4a0e-8cd0-b2986383c44d",
+      "dependsOn": [
+        "0f1f314b-28c4-42fe-9a34-b0aa634ce16d"
+      ]
+    },
+    {
+      "ref": "600b5660-4cab-4044-b0b2-8ce99d3c84e8",
+      "dependsOn": [
+        "eb6bf8b2-cd53-4d7e-bbf8-92be62ad0021"
+      ]
+    },
+    {
+      "ref": "6046510d-8ab4-40af-80d4-29511ba6ebba",
+      "dependsOn": []
+    },
+    {
+      "ref": "60563dc0-b4b0-4d63-b375-e28c3f2138c3",
+      "dependsOn": [
+        "6046510d-8ab4-40af-80d4-29511ba6ebba"
+      ]
+    },
+    {
+      "ref": "6faee94f-c645-44a6-a56f-bbbb861d51ca",
+      "dependsOn": [
+        "6046510d-8ab4-40af-80d4-29511ba6ebba"
+      ]
+    },
+    {
+      "ref": "8222c193-bfc8-48cc-afec-05c392973d35",
+      "dependsOn": [
+        "4088cf34-4fe9-4bdd-ba05-7b9cfb8a6b55",
+        "422fd68d-7479-4056-b34c-fedfea70fb0c",
+        "6046510d-8ab4-40af-80d4-29511ba6ebba",
+        "d8b13dca-18b8-49b2-99d4-d629bd0a2e4e",
+        "dcbedb6e-54e1-43d3-a8da-0b16fd977043"
+      ]
+    },
+    {
+      "ref": "86fdf46e-bfd1-42ec-95f8-5709157da596",
+      "dependsOn": []
+    },
+    {
+      "ref": "8d105353-e137-4b0a-b7d8-65ffeed74966",
+      "dependsOn": [
+        "0f1f314b-28c4-42fe-9a34-b0aa634ce16d"
+      ]
+    },
+    {
+      "ref": "944e1542-392e-4c62-8118-6011771a6833",
+      "dependsOn": [
+        "b9445f15-7ba2-4158-a610-4d4d27126f2f",
+        "pkg:npm/encoding@0.1.13",
+        "pkg:npm/errno@0.1.8",
+        "pkg:npm/esbuild-windows-64@0.15.5",
+        "pkg:npm/esbuild@0.15.5",
+        "pkg:npm/image-size@0.5.5",
+        "pkg:npm/make-dir@2.1.0",
+        "pkg:npm/needle@3.2.0",
+        "pkg:npm/shopping-app@0.0.0"
+      ]
+    },
+    {
+      "ref": "9c339b0c-259d-47ad-93d8-6fadadd61f3e",
+      "dependsOn": [
+        "0f1f314b-28c4-42fe-9a34-b0aa634ce16d"
+      ]
+    },
+    {
+      "ref": "a146417b-5e66-4d18-ad26-3cb6cb44c787",
+      "dependsOn": [
+        "0f1f314b-28c4-42fe-9a34-b0aa634ce16d"
+      ]
+    },
+    {
+      "ref": "b0a7506e-c2d1-4261-baa0-07f558c8f1f4",
+      "dependsOn": [
+        "944e1542-392e-4c62-8118-6011771a6833",
+        "ce31d757-45fa-4981-987e-75845579aa0b"
+      ]
+    },
+    {
+      "ref": "b9445f15-7ba2-4158-a610-4d4d27126f2f",
+      "dependsOn": []
+    },
+    {
+      "ref": "bc581015-219f-42a6-b890-f6cfeb1e479d",
+      "dependsOn": [
+        "4088cf34-4fe9-4bdd-ba05-7b9cfb8a6b55",
+        "422fd68d-7479-4056-b34c-fedfea70fb0c",
+        "6046510d-8ab4-40af-80d4-29511ba6ebba",
+        "60563dc0-b4b0-4d63-b375-e28c3f2138c3",
+        "dcbedb6e-54e1-43d3-a8da-0b16fd977043"
+      ]
+    },
+    {
+      "ref": "ce31d757-45fa-4981-987e-75845579aa0b",
+      "dependsOn": [
+        "4088cf34-4fe9-4bdd-ba05-7b9cfb8a6b55",
+        "422fd68d-7479-4056-b34c-fedfea70fb0c",
+        "533df078-a013-4d30-824f-8ecb16ffe106",
+        "600b5660-4cab-4044-b0b2-8ce99d3c84e8",
+        "6046510d-8ab4-40af-80d4-29511ba6ebba",
+        "60563dc0-b4b0-4d63-b375-e28c3f2138c3",
+        "6faee94f-c645-44a6-a56f-bbbb861d51ca",
+        "8222c193-bfc8-48cc-afec-05c392973d35",
+        "bc581015-219f-42a6-b890-f6cfeb1e479d",
+        "d8b13dca-18b8-49b2-99d4-d629bd0a2e4e",
+        "dcbedb6e-54e1-43d3-a8da-0b16fd977043",
+        "e1a8255b-62de-4424-9c4b-4071fde583b9"
+      ]
+    },
+    {
+      "ref": "d8b13dca-18b8-49b2-99d4-d629bd0a2e4e",
+      "dependsOn": [
+        "6046510d-8ab4-40af-80d4-29511ba6ebba",
+        "dcbedb6e-54e1-43d3-a8da-0b16fd977043"
+      ]
+    },
+    {
+      "ref": "dcbedb6e-54e1-43d3-a8da-0b16fd977043",
+      "dependsOn": [
+        "6046510d-8ab4-40af-80d4-29511ba6ebba",
+        "60563dc0-b4b0-4d63-b375-e28c3f2138c3",
+        "6faee94f-c645-44a6-a56f-bbbb861d51ca"
+      ]
+    },
+    {
+      "ref": "e1a8255b-62de-4424-9c4b-4071fde583b9",
+      "dependsOn": [
+        "6046510d-8ab4-40af-80d4-29511ba6ebba",
+        "dcbedb6e-54e1-43d3-a8da-0b16fd977043"
+      ]
+    },
+    {
+      "ref": "e84482a3-18e9-4537-b725-db700feeadaf",
+      "dependsOn": [
+        "0f1f314b-28c4-42fe-9a34-b0aa634ce16d"
+      ]
+    },
+    {
+      "ref": "eb6bf8b2-cd53-4d7e-bbf8-92be62ad0021",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/errno@0.1.8",
+      "dependsOn": [
+        "pkg:npm/prr@1.0.1"
+      ]
+    },
+    {
+      "ref": "pkg:npm/esbuild-windows-64@0.15.5",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/esbuild@0.15.5",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/image-size@0.5.5",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/make-dir@2.1.0",
+      "dependsOn": [
+        "pkg:npm/pify@4.0.1",
+        "pkg:npm/semver@5.7.1"
+      ]
+    },
+    {
+      "ref": "pkg:npm/needle@3.2.0",
+      "dependsOn": [
+        "pkg:npm/debug@3.2.7"
+      ]
+    },
+    {
+      "ref": "pkg:npm/pify@4.0.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/prr@1.0.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/semver@5.7.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/shopping-app@0.0.0",
+      "dependsOn": [
+        "0f1f314b-28c4-42fe-9a34-b0aa634ce16d",
+        "14e07c01-72f7-496b-a798-e4c4ccc5c0c8",
+        "19d08907-cc15-4e42-b894-941911235037",
+        "26d45268-16ca-463f-8dfe-66b26988ab05",
+        "36186a77-53f7-4dd5-8b0d-70df41170bf3",
+        "45bd3d3a-0287-4a78-b0bb-c1a4deba50a0",
+        "5eeae35c-1fd0-4a0e-8cd0-b2986383c44d",
+        "86fdf46e-bfd1-42ec-95f8-5709157da596",
+        "8d105353-e137-4b0a-b7d8-65ffeed74966",
+        "9c339b0c-259d-47ad-93d8-6fadadd61f3e",
+        "a146417b-5e66-4d18-ad26-3cb6cb44c787",
+        "e84482a3-18e9-4537-b725-db700feeadaf",
+        "pkg:npm/tslib@2.4.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/tslib@2.4.0",
+      "dependsOn": []
+    }
+  ],
+  "vulnerabilities": [
+    {
+      "id": "CVE-2022-25883",
+      "source": {
+        "name": "ghsa",
+        "url": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "alma"
+          },
+          "severity": "high"
+        },
+        {
+          "source": {
+            "name": "amazon"
+          },
+          "severity": "high"
+        },
+        {
+          "source": {
+            "name": "cbl-mariner"
+          },
+          "severity": "high"
+        },
+        {
+          "source": {
+            "name": "ghsa"
+          },
+          "score": 7.5,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        },
+        {
+          "source": {
+            "name": "nvd"
+          },
+          "score": 7.5,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        },
+        {
+          "source": {
+            "name": "oracle-oval"
+          },
+          "severity": "high"
+        },
+        {
+          "source": {
+            "name": "redhat"
+          },
+          "score": 7.5,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        },
+        {
+          "source": {
+            "name": "rocky"
+          },
+          "severity": "high"
+        }
+      ],
+      "cwes": [
+        1333
+      ],
+      "description": "Versions of the package semver before 7.5.2 are vulnerable to Regular Expression Denial of Service (ReDoS) via the function new Range, when untrusted user data is provided as a range.\r\r\r",
+      "recommendation": "Upgrade semver to version 7.5.2, 6.3.1, 5.7.2",
+      "advisories": [
+        {
+          "url": "https://avd.aquasec.com/nvd/cve-2022-25883"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2023:5363"
+        },
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2022-25883"
+        },
+        {
+          "url": "https://bugzilla.redhat.com/2216475"
+        },
+        {
+          "url": "https://bugzilla.redhat.com/2230948"
+        },
+        {
+          "url": "https://bugzilla.redhat.com/2230955"
+        },
+        {
+          "url": "https://bugzilla.redhat.com/2230956"
+        },
+        {
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2216475"
+        },
+        {
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2230948"
+        },
+        {
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2230955"
+        },
+        {
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2230956"
+        },
+        {
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2022-25883"
+        },
+        {
+          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-32002"
+        },
+        {
+          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-32006"
+        },
+        {
+          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-32559"
+        },
+        {
+          "url": "https://errata.almalinux.org/9/ALSA-2023-5363.html"
+        },
+        {
+          "url": "https://errata.rockylinux.org/RLSA-2023:5363"
+        },
+        {
+          "url": "https://github.com/advisories/GHSA-c2qf-rxjj-qqgw"
+        },
+        {
+          "url": "https://github.com/npm/node-semver"
+        },
+        {
+          "url": "https://github.com/npm/node-semver/blob/main/classes/range.js#L97-L104"
+        },
+        {
+          "url": "https://github.com/npm/node-semver/blob/main/classes/range.js%23L97-L104"
+        },
+        {
+          "url": "https://github.com/npm/node-semver/blob/main/internal/re.js#L138"
+        },
+        {
+          "url": "https://github.com/npm/node-semver/blob/main/internal/re.js#L160"
+        },
+        {
+          "url": "https://github.com/npm/node-semver/blob/main/internal/re.js%23L138"
+        },
+        {
+          "url": "https://github.com/npm/node-semver/blob/main/internal/re.js%23L160"
+        },
+        {
+          "url": "https://github.com/npm/node-semver/commit/2f8fd41487acf380194579ecb6f8b1bbfe116be0"
+        },
+        {
+          "url": "https://github.com/npm/node-semver/commit/717534ee353682f3bcf33e60a8af4292626d4441"
+        },
+        {
+          "url": "https://github.com/npm/node-semver/commit/928e56d21150da0413a3333a3148b20e741a920c"
+        },
+        {
+          "url": "https://github.com/npm/node-semver/pull/564"
+        },
+        {
+          "url": "https://github.com/npm/node-semver/pull/585"
+        },
+        {
+          "url": "https://github.com/npm/node-semver/pull/593"
+        },
+        {
+          "url": "https://linux.oracle.com/cve/CVE-2022-25883.html"
+        },
+        {
+          "url": "https://linux.oracle.com/errata/ELSA-2023-5363.html"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-25883"
+        },
+        {
+          "url": "https://security.netapp.com/advisory/ntap-20241025-0004"
+        },
+        {
+          "url": "https://security.netapp.com/advisory/ntap-20241025-0004/"
+        },
+        {
+          "url": "https://security.snyk.io/vuln/SNYK-JS-SEMVER-3247795"
+        },
+        {
+          "url": "https://www.cve.org/CVERecord?id=CVE-2022-25883"
+        }
+      ],
+      "published": "2023-06-21T05:15:09+00:00",
+      "updated": "2026-06-17T04:34:26+00:00",
+      "affects": [
+        {
+          "ref": "pkg:npm/semver@5.7.1",
+          "versions": [
+            {
+              "version": "5.7.1",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2025-66035",
+      "source": {
+        "name": "ghsa",
+        "url": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "ghsa"
+          },
+          "score": 7.7,
+          "severity": "high",
+          "method": "CVSSv4",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:N/SC:H/SI:N/SA:N"
+        },
+        {
+          "source": {
+            "name": "redhat"
+          },
+          "score": 7.1,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:L/A:N"
+        }
+      ],
+      "cwes": [
+        201,
+        359
+      ],
+      "description": "Angular is a development platform for building mobile and desktop web applications using TypeScript/JavaScript and other languages. Prior to versions 19.2.16, 20.3.14, and 21.0.1, there is a XSRF token leakage via protocol-relative URLs in angular HTTP clients. The vulnerability is a Credential Leak by App Logic that leads to the unauthorized disclosure of the Cross-Site Request Forgery (XSRF) token to an attacker-controlled domain. Angular's HttpClient has a built-in XSRF protection mechanism that works by checking if a request URL starts with a protocol (http:// or https://) to determine if it is cross-origin. If the URL starts with protocol-relative URL (//), it is incorrectly treated as a same-origin request, and the XSRF token is automatically added to the X-XSRF-TOKEN header. This issue has been patched in versions 19.2.16, 20.3.14, and 21.0.1. A workaround for this issue involves avoiding using protocol-relative URLs (URLs starting with //) in HttpClient requests. All backend communication URLs should be hardcoded as relative paths (starting with a single /) or fully qualified, trusted absolute URLs.",
+      "recommendation": "Upgrade @angular/common to version 21.0.1, 20.3.14, 19.2.16",
+      "advisories": [
+        {
+          "url": "https://avd.aquasec.com/nvd/cve-2025-66035"
+        },
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2025-66035"
+        },
+        {
+          "url": "https://advisory.echohq.com/cve/CVE-2025-66035"
+        },
+        {
+          "url": "https://cert-portal.siemens.com/productcert/html/ssa-253495.html"
+        },
+        {
+          "url": "https://cert-portal.siemens.com/productcert/html/ssa-485750.html"
+        },
+        {
+          "url": "https://github.com/advisories/GHSA-58c5-g7wp-6w37"
+        },
+        {
+          "url": "https://github.com/angular/angular"
+        },
+        {
+          "url": "https://github.com/angular/angular/commit/0276479e7d0e280e0f8d26fa567d3b7aa97a516f"
+        },
+        {
+          "url": "https://github.com/angular/angular/commit/05fe6686a97fa0bcd3cf157805b3612033f975bc"
+        },
+        {
+          "url": "https://github.com/angular/angular/commit/3240d856d942727372a705252f7c8c115394a41e"
+        },
+        {
+          "url": "https://github.com/angular/angular/releases/tag/19.2.16"
+        },
+        {
+          "url": "https://github.com/angular/angular/releases/tag/20.3.14"
+        },
+        {
+          "url": "https://github.com/angular/angular/releases/tag/21.0.1"
+        },
+        {
+          "url": "https://github.com/angular/angular/security/advisories/GHSA-58c5-g7wp-6w37"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-66035"
+        },
+        {
+          "url": "https://www.cve.org/CVERecord?id=CVE-2025-66035"
+        }
+      ],
+      "published": "2025-11-26T23:15:49+00:00",
+      "updated": "2026-10-19T13:10:00+00:00",
+      "affects": [
+        {
+          "ref": "26d45268-16ca-463f-8dfe-66b26988ab05",
+          "versions": [
+            {
+              "version": "14.2.12",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "4088cf34-4fe9-4bdd-ba05-7b9cfb8a6b55",
+          "versions": [
+            {
+              "version": "14.2.12",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2025-66412",
+      "source": {
+        "name": "ghsa",
+        "url": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "ghsa"
+          },
+          "score": 8.5,
+          "severity": "high",
+          "method": "CVSSv4",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+        },
+        {
+          "source": {
+            "name": "nvd"
+          },
+          "score": 5.4,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N"
+        },
+        {
+          "source": {
+            "name": "redhat"
+          },
+          "score": 8.1,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N"
+        }
+      ],
+      "cwes": [
+        79
+      ],
+      "description": "Angular is a development platform for building mobile and desktop web applications using TypeScript/JavaScript and other languages. Prior to 21.0.2, 20.3.15, and 19.2.17, A Stored Cross-Site Scripting (XSS) vulnerability has been identified in the Angular Template Compiler. It occurs because the compiler's internal security schema is incomplete, allowing attackers to bypass Angular's built-in security sanitization. Specifically, the schema fails to classify certain URL-holding attributes (e.g., those that could contain javascript: URLs) as requiring strict URL security, enabling the injection of malicious scripts. This vulnerability is fixed in 21.0.2, 20.3.15, and 19.2.17.",
+      "recommendation": "Upgrade @angular/compiler to version 21.0.2, 20.3.15, 19.2.17",
+      "advisories": [
+        {
+          "url": "https://avd.aquasec.com/nvd/cve-2025-66412"
+        },
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2025-66412"
+        },
+        {
+          "url": "https://advisory.echohq.com/cve/CVE-2025-66412"
+        },
+        {
+          "url": "https://cert-portal.siemens.com/productcert/html/ssa-253495.html"
+        },
+        {
+          "url": "https://cert-portal.siemens.com/productcert/html/ssa-485750.html"
+        },
+        {
+          "url": "https://github.com/advisories/GHSA-v4hv-rgfq-gp49"
+        },
+        {
+          "url": "https://github.com/angular/angular"
+        },
+        {
+          "url": "https://github.com/angular/angular/commit/1c6b0704fb63d051fab8acff84d076abfbc4893a"
+        },
+        {
+          "url": "https://github.com/angular/angular/security/advisories/GHSA-v4hv-rgfq-gp49"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-66412"
+        },
+        {
+          "url": "https://www.cve.org/CVERecord?id=CVE-2025-66412"
+        }
+      ],
+      "published": "2025-12-01T23:15:53+00:00",
+      "updated": "2026-10-18T18:10:00+00:00",
+      "affects": [
+        {
+          "ref": "9c339b0c-259d-47ad-93d8-6fadadd61f3e",
+          "versions": [
+            {
+              "version": "14.2.12",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "d8b13dca-18b8-49b2-99d4-d629bd0a2e4e",
+          "versions": [
+            {
+              "version": "14.2.12",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-101896",
+      "source": {
+        "name": "ghsa",
+        "url": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "ghsa"
+          },
+          "score": 8.2,
+          "severity": "high",
+          "method": "CVSSv4",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N"
+        },
+        {
+          "source": {
+            "name": "redhat"
+          },
+          "score": 7.5,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "cwes": [
+        400,
+        770
+      ],
+      "description": "Angular is a development platform for building mobile and desktop web applications using TypeScript/JavaScript and other languages. Prior to 20.3.32, 21.2.24, and 22.2.0, the @angular/router URL parser stores numeric matrix parameter names and numeric outlet names as properties on initially empty JavaScript objects during Node.js server-side rendering. V8 can interpret these URL-derived keys as array indices and allocate dense backing stores sized to high numeric values, so repeated small path segments cause disproportionate per-segment heap consumption. An unauthenticated attacker can send overlapping requests containing repeated numeric matrix parameters when SSR is enabled, the router directly parses the request URL, and upstream proxies allow semicolons and multiple path segments, eventually exhausting the Node.js old-space heap and terminating the SSR worker. Pure client-side Angular applications are not affected. This issue is fixed in versions 20.3.32, 21.2.24, and 22.2.0.",
+      "recommendation": "Upgrade @angular/router to version 22.2.0, 21.2.24, 20.3.32",
+      "advisories": [
+        {
+          "url": "https://avd.aquasec.com/nvd/cve-2026-101896"
+        },
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-101896"
+        },
+        {
+          "url": "https://github.com/angular/angular"
+        },
+        {
+          "url": "https://github.com/angular/angular/commit/03872a80bcf1c89b2b04cdd3f444b2ee954da583"
+        },
+        {
+          "url": "https://github.com/angular/angular/commit/5af61216eab8bf4a6697a1d79bda3d857c06f89d"
+        },
+        {
+          "url": "https://github.com/angular/angular/commit/ddfe21072ba32ca4cd9d7d3c6b7df66af81d58c4"
+        },
+        {
+          "url": "https://github.com/angular/angular/issues/70716"
+        },
+        {
+          "url": "https://github.com/angular/angular/pull/70717"
+        },
+        {
+          "url": "https://github.com/angular/angular/releases/tag/v20.3.32"
+        },
+        {
+          "url": "https://github.com/angular/angular/releases/tag/v21.2.24"
+        },
+        {
+          "url": "https://github.com/angular/angular/releases/tag/v22.2.0"
+        },
+        {
+          "url": "https://github.com/angular/angular/security/advisories/GHSA-ff3f-86qr-9cv3"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-101896"
+        },
+        {
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-101896"
+        }
+      ],
+      "published": "2026-10-14T16:17:29+00:00",
+      "updated": "2026-10-20T02:17:08+00:00",
+      "affects": [
+        {
+          "ref": "45bd3d3a-0287-4a78-b0bb-c1a4deba50a0",
+          "versions": [
+            {
+              "version": "14.2.12",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "533df078-a013-4d30-824f-8ecb16ffe106",
+          "versions": [
+            {
+              "version": "14.2.12",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-111752",
+      "source": {
+        "name": "ghsa",
+        "url": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "ghsa"
+          },
+          "score": 8.2,
+          "severity": "high",
+          "method": "CVSSv4",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N"
+        },
+        {
+          "source": {
+            "name": "redhat"
+          },
+          "score": 7.5,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "cwes": [
+        400,
+        405
+      ],
+      "description": "Angular is a development platform for building mobile and desktop web applications using TypeScript/JavaScript and other languages. Prior to 20.3.33, 21.2.25, and 22.2.1, @angular/router in Node.js server-side rendering fails to require auxiliary outlet URL segments to match routes configured for their outlet names. Crafted requests containing multiple unconfigured empty-path outlet groups can repeatedly evaluate the route configuration, construct duplicate ActivatedRouteSnapshot trees, execute canMatch guards and resolvers, and copy route parameters and queryParams for each outlet. An unauthenticated remote attacker can exhaust the Node.js heap or CPU and terminate an SSR worker when SSR is enabled, a route level contains an empty-path route or named outlet, upstream infrastructure forwards the request target, and the worker has a constrained heap. The allocation is transient rather than a persistent leak, and client-side SPAs and build-time prerendering are not affected. This issue is fixed in versions 20.3.33, 21.2.25, and 22.2.1.",
+      "recommendation": "Upgrade @angular/router to version 22.2.1, 21.2.25, 20.3.33",
+      "advisories": [
+        {
+          "url": "https://avd.aquasec.com/nvd/cve-2026-111752"
+        },
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-111752"
+        },
+        {
+          "url": "https://github.com/angular/angular"
+        },
+        {
+          "url": "https://github.com/angular/angular/commit/a83f8119acd466b524ae0113096ed188358d6d6c"
+        },
+        {
+          "url": "https://github.com/angular/angular/commit/b0d2ba0f54e21cb57ea5a0ca0d8e6065f28e23a0"
+        },
+        {
+          "url": "https://github.com/angular/angular/commit/b6bf6504adab1a78cc62ad8402f6bed229e620bd"
+        },
+        {
+          "url": "https://github.com/angular/angular/commit/e9bf52aa03a3b9b302c33ffbc967ef0e1de5fb79"
+        },
+        {
+          "url": "https://github.com/angular/angular/issues/70932"
+        },
+        {
+          "url": "https://github.com/angular/angular/issues/70997"
+        },
+        {
+          "url": "https://github.com/angular/angular/pull/71055"
+        },
+        {
+          "url": "https://github.com/angular/angular/releases/tag/v20.3.33"
+        },
+        {
+          "url": "https://github.com/angular/angular/releases/tag/v21.2.25"
+        },
+        {
+          "url": "https://github.com/angular/angular/releases/tag/v22.2.1"
+        },
+        {
+          "url": "https://github.com/angular/angular/security/advisories/GHSA-62vg-58rm-qff7"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111752"
+        },
+        {
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-111752"
+        }
+      ],
+      "published": "2026-11-03T21:16:57+00:00",
+      "updated": "2026-11-12T20:07:11+00:00",
+      "affects": [
+        {
+          "ref": "45bd3d3a-0287-4a78-b0bb-c1a4deba50a0",
+          "versions": [
+            {
+              "version": "14.2.12",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "533df078-a013-4d30-824f-8ecb16ffe106",
+          "versions": [
+            {
+              "version": "14.2.12",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-111753",
+      "source": {
+        "name": "ghsa",
+        "url": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "ghsa"
+          },
+          "score": 5.9,
+          "severity": "medium",
+          "method": "CVSSv4",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:A/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N"
+        },
+        {
+          "source": {
+            "name": "redhat"
+          },
+          "score": 6.5,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N"
+        }
+      ],
+      "cwes": [
+        201,
+        359
+      ],
+      "description": "Angular is a development platform for building mobile and desktop web applications using TypeScript/JavaScript and other languages. Prior to 20.3.34 and 21.0.3, the @angular/common HttpClient function xsrfInterceptorFn uses a regular expression that does not normalize request URLs in the same way as the browser's WHATWG URL parser. With XSRF protection enabled, a mutating HTTP request to an attacker-controlled URL containing backslashes, stripped control characters or spaces, or removable ASCII whitespace can be misclassified as relative and same-origin, causing the interceptor to attach the X-XSRF-TOKEN header before the browser dispatches the request to a cross-origin host. With permissive CORS handling for the custom header, the attacker can obtain the victim's XSRF token and use it to perform cross-site request forgery against the victim session. This issue is fixed in versions 20.3.34 and 21.0.3.",
+      "recommendation": "Upgrade @angular/common to version 21.0.3, 20.3.34",
+      "advisories": [
+        {
+          "url": "https://avd.aquasec.com/nvd/cve-2026-111753"
+        },
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-111753"
+        },
+        {
+          "url": "https://github.com/angular/angular"
+        },
+        {
+          "url": "https://github.com/angular/angular/commit/0659d11c854c9c6b886a2e925afef98d70bb005f"
+        },
+        {
+          "url": "https://github.com/angular/angular/commit/20474d3f0fd7c64071add6e84acf720627e5c19b"
+        },
+        {
+          "url": "https://github.com/angular/angular/commit/933ce817d53e25926844fa56af8230816763d08e"
+        },
+        {
+          "url": "https://github.com/angular/angular/issues/71294"
+        },
+        {
+          "url": "https://github.com/angular/angular/pull/65683"
+        },
+        {
+          "url": "https://github.com/angular/angular/pull/71295"
+        },
+        {
+          "url": "https://github.com/angular/angular/releases/tag/21.0.3"
+        },
+        {
+          "url": "https://github.com/angular/angular/releases/tag/v20.3.34"
+        },
+        {
+          "url": "https://github.com/angular/angular/security/advisories/GHSA-jfgx-762w-99vr"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111753"
+        },
+        {
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-111753"
+        }
+      ],
+      "published": "2026-11-05T21:18:35+00:00",
+      "updated": "2026-11-12T22:18:35+00:00",
+      "affects": [
+        {
+          "ref": "26d45268-16ca-463f-8dfe-66b26988ab05",
+          "versions": [
+            {
+              "version": "14.2.12",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "4088cf34-4fe9-4bdd-ba05-7b9cfb8a6b55",
+          "versions": [
+            {
+              "version": "14.2.12",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-22610",
+      "source": {
+        "name": "ghsa",
+        "url": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "ghsa"
+          },
+          "score": 8.5,
+          "severity": "high",
+          "method": "CVSSv4",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+        },
+        {
+          "source": {
+            "name": "nvd"
+          },
+          "score": 6.1,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+        },
+        {
+          "source": {
+            "name": "redhat"
+          },
+          "score": 7.3,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:N"
+        }
+      ],
+      "cwes": [
+        79
+      ],
+      "description": "Angular is a development platform for building mobile and desktop web applications using TypeScript/JavaScript and other languages. Prior to versions 19.2.18, 20.3.16, 21.0.7, and 21.1.0-rc.0, a cross-site scripting (XSS) vulnerability has been identified in the Angular Template Compiler. The vulnerability exists because Angular’s internal sanitization schema fails to recognize the href and xlink:href attributes of SVG <script> elements as a Resource URL context. This issue has been patched in versions 19.2.18, 20.3.16, 21.0.7, and 21.1.0-rc.0.",
+      "recommendation": "Upgrade @angular/compiler to version 21.1.0-rc.0, 21.0.7, 20.3.16, 19.2.18; Upgrade @angular/core to version 21.1.0-rc.0, 21.0.7, 20.3.16, 19.2.18",
+      "advisories": [
+        {
+          "url": "https://avd.aquasec.com/nvd/cve-2026-22610"
+        },
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-22610"
+        },
+        {
+          "url": "https://advisory.echohq.com/cve/CVE-2026-22610"
+        },
+        {
+          "url": "https://cert-portal.siemens.com/productcert/html/ssa-253495.html"
+        },
+        {
+          "url": "https://cert-portal.siemens.com/productcert/html/ssa-485750.html"
+        },
+        {
+          "url": "https://github.com/advisories/GHSA-jrmj-c5cx-3cw6"
+        },
+        {
+          "url": "https://github.com/angular/angular"
+        },
+        {
+          "url": "https://github.com/angular/angular/commit/91dc91bae4a1bbefc58bef6ef739d0e02ab44d56"
+        },
+        {
+          "url": "https://github.com/angular/angular/pull/66318"
+        },
+        {
+          "url": "https://github.com/angular/angular/security/advisories/GHSA-jrmj-c5cx-3cw6"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-22610"
+        },
+        {
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-22610"
+        }
+      ],
+      "published": "2026-01-10T04:16:01+00:00",
+      "updated": "2026-06-17T10:20:09+00:00",
+      "affects": [
+        {
+          "ref": "36186a77-53f7-4dd5-8b0d-70df41170bf3",
+          "versions": [
+            {
+              "version": "14.2.12",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "9c339b0c-259d-47ad-93d8-6fadadd61f3e",
+          "versions": [
+            {
+              "version": "14.2.12",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "d8b13dca-18b8-49b2-99d4-d629bd0a2e4e",
+          "versions": [
+            {
+              "version": "14.2.12",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "dcbedb6e-54e1-43d3-a8da-0b16fd977043",
+          "versions": [
+            {
+              "version": "14.2.12",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-27970",
+      "source": {
+        "name": "ghsa",
+        "url": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "ghsa"
+          },
+          "score": 6.1,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+        },
+        {
+          "source": {
+            "name": "ghsa"
+          },
+          "score": 7,
+          "severity": "high",
+          "method": "CVSSv4",
+          "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:H/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+        },
+        {
+          "source": {
+            "name": "nvd"
+          },
+          "score": 6.1,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+        },
+        {
+          "source": {
+            "name": "redhat"
+          },
+          "score": 7.1,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:L"
+        }
+      ],
+      "cwes": [
+        79
+      ],
+      "description": "Angular is a development platform for building mobile and desktop web applications using TypeScript/JavaScript and other languages. Versions prior to 21.2.0, 21.1.16, 20.3.17, and 19.2.19 have a cross-Site scripting vulnerability in the Angular internationalization (i18n) pipeline. In ICU messages (International Components for Unicode), HTML from translated content was not properly sanitized and could execute arbitrary JavaScript. Angular i18n typically involves three steps, extracting all messages from an application in the source language, sending the messages to be translated, and then merging their translations back into the final source code. Translations are frequently handled by contracts with specific partner companies, and involve sending the source messages to a separate contractor before receiving final translations for display to the end user. If the returned translations have malicious content, it could be rendered into the application and execute arbitrary JavaScript. When successfully exploited, this vulnerability allows for execution of attacker controlled JavaScript in the application origin. Depending on the nature of the application being exploited this could lead to credential exfiltration and/or page vandalism. Several preconditions apply to the attack. The attacker must compromise the translation file (xliff, xtb, etc.). Unlike most XSS vulnerabilities, this issue is not exploitable by arbitrary users. An attacker must first compromise an application's translation file before they can escalate privileges into the Angular application client. The victim application must use Angular i18n, use one or more ICU messages, render an ICU message, and not defend against XSS via a safe content security policy. Versions 21.2.0, 21.1.6, 20.3.17, and 19.2.19 patch the issue. Until the patch is applied, developers should consider reviewing and verifying translated content received from untrusted third parties before incorporating it in an Angular application, enabling strict CSP controls to block unauthorized JavaScript from executing on the page, and enabling Trusted Types to enforce proper HTML sanitization.",
+      "recommendation": "Upgrade @angular/core to version 21.2.0, 21.1.6, 20.3.17, 19.2.19",
+      "advisories": [
+        {
+          "url": "https://avd.aquasec.com/nvd/cve-2026-27970"
+        },
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-27970"
+        },
+        {
+          "url": "https://advisory.echohq.com/cve/CVE-2026-27970"
+        },
+        {
+          "url": "https://angular.dev/best-practices/security#enforcing-trusted-types"
+        },
+        {
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2442934"
+        },
+        {
+          "url": "https://developer.mozilla.org/en-US/docs/Web/API/Trusted_Types_API"
+        },
+        {
+          "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP"
+        },
+        {
+          "url": "https://developer.mozilla.org/en-US/docs/Web/Security/Attacks/XSS"
+        },
+        {
+          "url": "https://github.com/advisories/GHSA-prjf-86w9-mfqv"
+        },
+        {
+          "url": "https://github.com/angular/angular"
+        },
+        {
+          "url": "https://github.com/angular/angular/commit/306f367899dfc2e04238fecd3455547b5d54075d"
+        },
+        {
+          "url": "https://github.com/angular/angular/commit/7d58b798c626bb0e4e5f89ca8affdce4f352b232"
+        },
+        {
+          "url": "https://github.com/angular/angular/commit/b85830953281ff3a1a77bbfe69019d352d509c93"
+        },
+        {
+          "url": "https://github.com/angular/angular/pull/67183"
+        },
+        {
+          "url": "https://github.com/angular/angular/security/advisories/GHSA-prjf-86w9-mfqv"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-27970"
+        },
+        {
+          "url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-27970.json"
+        },
+        {
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-27970"
+        }
+      ],
+      "published": "2026-02-26T02:16:24+00:00",
+      "updated": "2026-07-15T02:19:13+00:00",
+      "affects": [
+        {
+          "ref": "36186a77-53f7-4dd5-8b0d-70df41170bf3",
+          "versions": [
+            {
+              "version": "14.2.12",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "dcbedb6e-54e1-43d3-a8da-0b16fd977043",
+          "versions": [
+            {
+              "version": "14.2.12",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-50170",
+      "source": {
+        "name": "ghsa",
+        "url": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "ghsa"
+          },
+          "score": 7.5,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        },
+        {
+          "source": {
+            "name": "ghsa"
+          },
+          "score": 8.2,
+          "severity": "high",
+          "method": "CVSSv4",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N"
+        },
+        {
+          "source": {
+            "name": "nvd"
+          },
+          "score": 7.5,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        }
+      ],
+      "cwes": [
+        524
+      ],
+      "description": "Angular is a development platform for building mobile and desktop web applications using TypeScript/JavaScript and other languages. Prior to 22.0.0-rc.2, 21.2.15, 20.3.22, and 19.2.23, a vulnerability was discovered in @angular/common when Server-Side Rendering (SSR) and hydration are enabled. The HttpTransferCache utility optimizes hydration by caching outgoing HTTP requests performed during SSR and transferring the cached state to the client-side application via TransferState. However, the caching mechanism fails to inspect the withCredentials flag or the Cookie header of outgoing requests. As a result, credentialed, user-specific responses may be cached by default in the shared TransferState payload. When these responses are serialized into the HTML, any caching layer (such as a CDN, reverse proxy, or shared server cache) that caches the SSR-rendered HTML page could inadvertently cache and leak one user's private data to other users, leading to a high-severity information disclosure vulnerability. This vulnerability is fixed in 22.0.0-rc.2, 21.2.15, 20.3.22, and 19.2.23.",
+      "recommendation": "Upgrade @angular/common to version 22.0.0-rc.2, 20.3.22, 19.2.23, 21.2.15",
+      "advisories": [
+        {
+          "url": "https://avd.aquasec.com/nvd/cve-2026-50170"
+        },
+        {
+          "url": "https://github.com/angular/angular"
+        },
+        {
+          "url": "https://github.com/angular/angular/pull/67964"
+        },
+        {
+          "url": "https://github.com/angular/angular/security/advisories/GHSA-q6f4-qqrg-jv6x"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-50170"
+        }
+      ],
+      "published": "2026-06-22T18:16:42+00:00",
+      "updated": "2026-07-09T15:31:59+00:00",
+      "affects": [
+        {
+          "ref": "26d45268-16ca-463f-8dfe-66b26988ab05",
+          "versions": [
+            {
+              "version": "14.2.12",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "4088cf34-4fe9-4bdd-ba05-7b9cfb8a6b55",
+          "versions": [
+            {
+              "version": "14.2.12",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-50171",
+      "source": {
+        "name": "ghsa",
+        "url": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "ghsa"
+          },
+          "score": 6.1,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+        },
+        {
+          "source": {
+            "name": "ghsa"
+          },
+          "score": 8.2,
+          "severity": "high",
+          "method": "CVSSv4",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N"
+        },
+        {
+          "source": {
+            "name": "nvd"
+          },
+          "score": 6.1,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+        },
+        {
+          "source": {
+            "name": "redhat"
+          },
+          "score": 5.9,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "cwes": [
+        400,
+        834
+      ],
+      "description": "Angular is a development platform for building mobile and desktop web applications using TypeScript/JavaScript and other languages. Prior to 22.0.0-rc.2, 21.2.15, 20.3.22, and 19.2.23, a Denial of Service (DoS) vulnerability exists in the @angular/common package of Angular. The formatNumber function, which is also utilized by DecimalPipe, PercentPipe, and CurrencyPipe, does not properly validate the upper bounds of the digitsInfo parameter. Specifically, the minimum and maximum fraction digits parsed from the digitsInfo string (e.g., 1.2-4) are converted to integers and used without limits. When parsing a maliciously crafted digitsInfo string with excessively large fraction digit values (e.g., 1.200000000-200000000), the internal roundNumber function attempts to pad the digits array to match the requested fraction size. This results in an unbounded loop that repeatedly pushes elements into an array.  This vulnerability is fixed in 22.0.0-rc.2, 21.2.15, 20.3.22, and 19.2.23.",
+      "recommendation": "Upgrade @angular/common to version 22.0.0-rc.2, 20.3.22, 19.2.23, 21.2.15",
+      "advisories": [
+        {
+          "url": "https://avd.aquasec.com/nvd/cve-2026-50171"
+        },
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-50171"
+        },
+        {
+          "url": "https://advisory.echohq.com/cve/CVE-2026-50171"
+        },
+        {
+          "url": "https://github.com/advisories/GHSA-p3vc-36g9-x9gr"
+        },
+        {
+          "url": "https://github.com/angular/angular"
+        },
+        {
+          "url": "https://github.com/angular/angular/pull/68840"
+        },
+        {
+          "url": "https://github.com/angular/angular/security/advisories/GHSA-p3vc-36g9-x9gr"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-50171"
+        },
+        {
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-50171"
+        }
+      ],
+      "published": "2026-06-22T18:16:42+00:00",
+      "updated": "2026-07-09T15:41:41+00:00",
+      "affects": [
+        {
+          "ref": "26d45268-16ca-463f-8dfe-66b26988ab05",
+          "versions": [
+            {
+              "version": "14.2.12",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "4088cf34-4fe9-4bdd-ba05-7b9cfb8a6b55",
+          "versions": [
+            {
+              "version": "14.2.12",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-50557",
+      "source": {
+        "name": "ghsa",
+        "url": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "ghsa"
+          },
+          "score": 6.1,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+        },
+        {
+          "source": {
+            "name": "ghsa"
+          },
+          "score": 5.3,
+          "severity": "medium",
+          "method": "CVSSv4",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N"
+        },
+        {
+          "source": {
+            "name": "nvd"
+          },
+          "score": 6.1,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+        },
+        {
+          "source": {
+            "name": "redhat"
+          },
+          "score": 6.1,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+        }
+      ],
+      "cwes": [
+        79
+      ],
+      "description": "Angular is a development platform for building mobile and desktop web applications using TypeScript/JavaScript and other languages. Prior to 22.0.0-rc.2, 21.2.15, 20.3.22 and 19.2.22, an issue in the @angular/compiler and @angular/core packages allows bypassing element and attribute sanitization/validation through specific namespace workarounds. Specifically, namespaced script elements (e.g., <svg:script> or <:svg:script>) were not properly identified as script elements by the Angular template preparser, allowing them to pass through template compilation without being stripped. Furthermore, security context schema mappings for element attributes did not consistently handle attributes within namespaced elements (like SVG and MathML), opening up gaps where malicious namespaced attributes could bypass runtime and compile-time sanitizers. Combined, these flaws enable an attacker who can inject or supply a template/tag structure with custom namespaces to bypass Angular's script-stripping logic and attribute sanitizers, leading to client-side Cross-Site Scripting (XSS). This vulnerability is fixed in 22.0.0-rc.2, 21.2.15, 20.3.22 and 19.2.22.",
+      "recommendation": "Upgrade @angular/compiler to version 21.2.15, 22.0.0-rc.2, 20.3.22, 19.2.22; Upgrade @angular/core to version 21.2.15, 22.0.0-rc.2, 20.3.22, 19.2.22",
+      "advisories": [
+        {
+          "url": "https://avd.aquasec.com/nvd/cve-2026-50557"
+        },
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-50557"
+        },
+        {
+          "url": "https://github.com/angular/angular"
+        },
+        {
+          "url": "https://github.com/angular/angular/pull/68689"
+        },
+        {
+          "url": "https://github.com/angular/angular/pull/68868"
+        },
+        {
+          "url": "https://github.com/angular/angular/security/advisories/GHSA-f3m7-gqxr-g87x"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-50557"
+        },
+        {
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-50557"
+        }
+      ],
+      "published": "2026-06-22T16:16:38+00:00",
+      "updated": "2026-07-09T15:40:45+00:00",
+      "affects": [
+        {
+          "ref": "36186a77-53f7-4dd5-8b0d-70df41170bf3",
+          "versions": [
+            {
+              "version": "14.2.12",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "9c339b0c-259d-47ad-93d8-6fadadd61f3e",
+          "versions": [
+            {
+              "version": "14.2.12",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "d8b13dca-18b8-49b2-99d4-d629bd0a2e4e",
+          "versions": [
+            {
+              "version": "14.2.12",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "dcbedb6e-54e1-43d3-a8da-0b16fd977043",
+          "versions": [
+            {
+              "version": "14.2.12",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-52725",
+      "source": {
+        "name": "ghsa",
+        "url": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "ghsa"
+          },
+          "score": 6.1,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+        },
+        {
+          "source": {
+            "name": "ghsa"
+          },
+          "score": 5.3,
+          "severity": "medium",
+          "method": "CVSSv4",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N"
+        },
+        {
+          "source": {
+            "name": "nvd"
+          },
+          "score": 6.1,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+        },
+        {
+          "source": {
+            "name": "redhat"
+          },
+          "score": 6.8,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:N"
+        }
+      ],
+      "cwes": [
+        79
+      ],
+      "description": "Angular is a development platform for building mobile and desktop web applications using TypeScript/JavaScript and other languages. Prior to 22.0.0-rc.2, 21.2.15, 20.3.22, and 19.2.23, an issue in the @angular/core package allows bypassing script-execution restrictions during dynamic component creation. Specifically, the dynamic component instantiation mechanism (createComponent) failed to reject mounting components directly onto a <script> or namespaced script element (such as <svg:script>). This enabled the initialization of custom components on a tag that executes scripts, allowing attackers to hijack or inject script-executing hosts. This flaw enables an attacker who can control the host element or selector parameter passed to createComponent to initialize or mount an Angular component directly onto a <script> tag, leading to execution of untrusted code or client-side Cross-Site Scripting (XSS). This vulnerability is fixed in 22.0.0-rc.2, 21.2.15, 20.3.22, and 19.2.23.",
+      "recommendation": "Upgrade @angular/core to version 21.2.15, 22.0.0-rc.2, 19.2.23, 20.3.22",
+      "advisories": [
+        {
+          "url": "https://avd.aquasec.com/nvd/cve-2026-52725"
+        },
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-52725"
+        },
+        {
+          "url": "https://github.com/angular/angular"
+        },
+        {
+          "url": "https://github.com/angular/angular/pull/68686"
+        },
+        {
+          "url": "https://github.com/angular/angular/pull/68713"
+        },
+        {
+          "url": "https://github.com/angular/angular/security/advisories/GHSA-692r-grfm-v8x7"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52725"
+        },
+        {
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-52725"
+        }
+      ],
+      "published": "2026-06-22T16:16:38+00:00",
+      "updated": "2026-07-09T15:38:38+00:00",
+      "affects": [
+        {
+          "ref": "36186a77-53f7-4dd5-8b0d-70df41170bf3",
+          "versions": [
+            {
+              "version": "14.2.12",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "dcbedb6e-54e1-43d3-a8da-0b16fd977043",
+          "versions": [
+            {
+              "version": "14.2.12",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-54265",
+      "source": {
+        "name": "ghsa",
+        "url": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "ghsa"
+          },
+          "score": 6.1,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+        },
+        {
+          "source": {
+            "name": "ghsa"
+          },
+          "score": 5.3,
+          "severity": "medium",
+          "method": "CVSSv4",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N"
+        },
+        {
+          "source": {
+            "name": "nvd"
+          },
+          "score": 6.1,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+        },
+        {
+          "source": {
+            "name": "redhat"
+          },
+          "score": 6.1,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+        }
+      ],
+      "cwes": [
+        79
+      ],
+      "description": "Angular is a development platform for building mobile and desktop web applications using TypeScript/JavaScript and other languages. Prior to 22.0.1, 21.2.17, and 20.3.25, an issue in the @angular/compiler package allows bypassing DOM property sanitization through the use of two-way property bindings. Specifically, when a native DOM property that requires sanitization (such as innerHTML, srcdoc, src, href, data, or sandbox) is bound using the two-way binding syntax (e.g., [(innerHTML)]=\"value\" or bindon-innerHTML=\"value\"), the Angular template compiler failed to apply the appropriate schema-derived sanitizer resolution to the TwoWayProperty operation. As a result, native two-way DOM bindings were emitted without the required sanitizer function, whereas equivalent one-way bindings would be properly sanitized. This flaw enables an attacker who can control the value of a two-way bound sensitive property to bypass Angular's built-in sanitization logic, potentially leading to client-side Cross-Site Scripting (XSS). This vulnerability is fixed in 22.0.1, 21.2.17, and 20.3.25.",
+      "recommendation": "Upgrade @angular/compiler to version 22.0.1, 21.2.17, 20.3.25",
+      "advisories": [
+        {
+          "url": "https://avd.aquasec.com/nvd/cve-2026-54265"
+        },
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-54265"
+        },
+        {
+          "url": "https://github.com/angular/angular"
+        },
+        {
+          "url": "https://github.com/angular/angular/commit/3c70270c96677c0dd33585f2afe8e187113e5fb4"
+        },
+        {
+          "url": "https://github.com/angular/angular/pull/69107"
+        },
+        {
+          "url": "https://github.com/angular/angular/security/advisories/GHSA-58w9-8g37-x9v5"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-54265"
+        },
+        {
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-54265"
+        }
+      ],
+      "published": "2026-06-22T16:16:39+00:00",
+      "updated": "2026-07-09T15:39:01+00:00",
+      "affects": [
+        {
+          "ref": "9c339b0c-259d-47ad-93d8-6fadadd61f3e",
+          "versions": [
+            {
+              "version": "14.2.12",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "d8b13dca-18b8-49b2-99d4-d629bd0a2e4e",
+          "versions": [
+            {
+              "version": "14.2.12",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-54266",
+      "source": {
+        "name": "ghsa",
+        "url": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "ghsa"
+          },
+          "score": 6.1,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+        },
+        {
+          "source": {
+            "name": "ghsa"
+          },
+          "score": 8.8,
+          "severity": "high",
+          "method": "CVSSv4",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N"
+        },
+        {
+          "source": {
+            "name": "nvd"
+          },
+          "score": 6.1,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+        }
+      ],
+      "cwes": [
+        328,
+        345
+      ],
+      "description": "Angular is a development platform for building mobile and desktop web applications using TypeScript/JavaScript and other languages. Prior to 22.0.1, 21.2.17, and 20.3.25, Angular's HttpTransferCache caches HTTP requests made during Server-Side Rendering (SSR) so that they can be reused during client-side hydration. This avoids repeating the same HTTP requests on the client. The cached responses are stored in TransferState using a cache key generated by hashing request properties (method, response type, mapped URL, serialized body, and sorted query parameters). The cache keys are generated using a weak 32-bit DJB2-like polynomial rolling hash. The 32-bit hash space is extremely small, allowing attackers to find hash collisions. An attacker can easily find a query parameter string (e.g., q=aaCAZMMM for a search request) that produces the exact same 32-bit hash as a sensitive endpoint (e.g., /api/user/profile). When a victim visits a crafted link containing the colliding parameter, the SSR process executes both the search request and the profile request. Due to the hash collision, the search response overwrites the profile response in the TransferState cache. This vulnerability is fixed in 22.0.1, 21.2.17, and 20.3.25.",
+      "recommendation": "Upgrade @angular/common to version 22.0.1, 21.2.17, 20.3.25",
+      "advisories": [
+        {
+          "url": "https://avd.aquasec.com/nvd/cve-2026-54266"
+        },
+        {
+          "url": "https://github.com/angular/angular"
+        },
+        {
+          "url": "https://github.com/angular/angular/commit/5f36274da3f961430ae72865159afa02a1dd9133"
+        },
+        {
+          "url": "https://github.com/angular/angular/pull/69153"
+        },
+        {
+          "url": "https://github.com/angular/angular/security/advisories/GHSA-39pv-4j6c-2g6v"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-54266"
+        }
+      ],
+      "published": "2026-06-22T16:16:39+00:00",
+      "updated": "2026-07-09T15:39:58+00:00",
+      "affects": [
+        {
+          "ref": "26d45268-16ca-463f-8dfe-66b26988ab05",
+          "versions": [
+            {
+              "version": "14.2.12",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "4088cf34-4fe9-4bdd-ba05-7b9cfb8a6b55",
+          "versions": [
+            {
+              "version": "14.2.12",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-54267",
+      "source": {
+        "name": "ghsa",
+        "url": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "ghsa"
+          },
+          "score": 6.1,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+        },
+        {
+          "source": {
+            "name": "ghsa"
+          },
+          "score": 8.6,
+          "severity": "high",
+          "method": "CVSSv4",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N"
+        },
+        {
+          "source": {
+            "name": "nvd"
+          },
+          "score": 6.1,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+        },
+        {
+          "source": {
+            "name": "redhat"
+          },
+          "score": 4.7,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:L/I:L/A:N"
+        }
+      ],
+      "cwes": [
+        79,
+        471
+      ],
+      "description": "Angular is a development platform for building mobile and desktop web applications using TypeScript/JavaScript and other languages. Prior to 22.0.1, 21.2.17, and 20.3.25, to optimize client-side bootstrap in Server-Side Rendered (SSR) environments, Angular supports Hydration via provideClientHydration(). During SSR, Angular serializes the application's runtime state (such as cached HttpClient responses) and outputs it into the HTML stream as a <script> tag with a predictable identifier. During client bootstrap, Angular recovers this state by looking up the element via document.getElementById('ng-state') and parsing its text content. Because the DOM element lookup for the state container is predictable and relies solely on the ID selector (ng-state), it is susceptible to DOM Clobbering. If the application binds untrusted user input or CMS content to element properties such as id (e.g., <div [id]=\"userInput\"> or <a id=\"ng-state\">) before the genuine <script> tag is parsed by the browser, the attacker-controlled element takes precedence in the DOM lookup. During hydration, when Angular calls document.getElementById('ng-state'), the browser returns the attacker's clobbered element. Angular then attempts to parse the text content or attributes of this clobbered element as JSON. This vulnerability is fixed in 22.0.1, 21.2.17, and 20.3.25.",
+      "recommendation": "Upgrade @angular/core to version 22.0.1, 21.2.17, 20.3.25",
+      "advisories": [
+        {
+          "url": "https://avd.aquasec.com/nvd/cve-2026-54267"
+        },
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-54267"
+        },
+        {
+          "url": "https://advisory.echohq.com/cve/CVE-2026-54267"
+        },
+        {
+          "url": "https://github.com/advisories/GHSA-rgjc-h3x7-9mwg"
+        },
+        {
+          "url": "https://github.com/angular/angular"
+        },
+        {
+          "url": "https://github.com/angular/angular/commit/6bde84fa8e6a5770b54040fbbc9bf10d5d0386fa"
+        },
+        {
+          "url": "https://github.com/angular/angular/pull/69064"
+        },
+        {
+          "url": "https://github.com/angular/angular/security/advisories/GHSA-rgjc-h3x7-9mwg"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-54267"
+        },
+        {
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-54267"
+        }
+      ],
+      "published": "2026-06-22T16:16:39+00:00",
+      "updated": "2026-07-09T15:39:24+00:00",
+      "affects": [
+        {
+          "ref": "36186a77-53f7-4dd5-8b0d-70df41170bf3",
+          "versions": [
+            {
+              "version": "14.2.12",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "dcbedb6e-54e1-43d3-a8da-0b16fd977043",
+          "versions": [
+            {
+              "version": "14.2.12",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-54268",
+      "source": {
+        "name": "ghsa",
+        "url": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "ghsa"
+          },
+          "score": 7.5,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        },
+        {
+          "source": {
+            "name": "ghsa"
+          },
+          "score": 8.2,
+          "severity": "high",
+          "method": "CVSSv4",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N"
+        },
+        {
+          "source": {
+            "name": "nvd"
+          },
+          "score": 7.5,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        },
+        {
+          "source": {
+            "name": "redhat"
+          },
+          "score": 5.3,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+        }
+      ],
+      "cwes": [
+        400,
+        1333
+      ],
+      "description": "Angular is a development platform for building mobile and desktop web applications using TypeScript/JavaScript and other languages. Prior to 22.0.1, 21.2.17, and 20.3.25, a Denial of Service (DoS) vulnerability exists in the @angular/common package of the Angular framework. The formatDate function, which is also utilized by the standard Angular DatePipe, does not properly limit or validate the length of the format parameter. When parsing a maliciously crafted, excessively long date format string (e.g., a repeating pattern or very large string), the internal parser splits the string iteratively using a regular expression loop. This results in uncontrolled resource consumption (high CPU utilization and excessive memory allocations), leading to a Denial of Service (DoS). This vulnerability is fixed in 22.0.1, 21.2.17, and 20.3.25.",
+      "recommendation": "Upgrade @angular/common to version 22.0.1, 21.2.17, 20.3.25",
+      "advisories": [
+        {
+          "url": "https://avd.aquasec.com/nvd/cve-2026-54268"
+        },
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-54268"
+        },
+        {
+          "url": "https://advisory.echohq.com/cve/CVE-2026-54268"
+        },
+        {
+          "url": "https://github.com/advisories/GHSA-48r7-hpm6-gfxm"
+        },
+        {
+          "url": "https://github.com/angular/angular"
+        },
+        {
+          "url": "https://github.com/angular/angular/commit/eeb03f4ea310e2e51ba5d53a421ec7b418e186cd"
+        },
+        {
+          "url": "https://github.com/angular/angular/pull/69197"
+        },
+        {
+          "url": "https://github.com/angular/angular/security/advisories/GHSA-48r7-hpm6-gfxm"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-54268"
+        },
+        {
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-54268"
+        }
+      ],
+      "published": "2026-06-22T16:16:39+00:00",
+      "updated": "2026-07-09T15:39:41+00:00",
+      "affects": [
+        {
+          "ref": "26d45268-16ca-463f-8dfe-66b26988ab05",
+          "versions": [
+            {
+              "version": "14.2.12",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "4088cf34-4fe9-4bdd-ba05-7b9cfb8a6b55",
+          "versions": [
+            {
+              "version": "14.2.12",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-68945",
+      "source": {
+        "name": "ghsa",
+        "url": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "ghsa"
+          },
+          "score": 8.8,
+          "severity": "high",
+          "method": "CVSSv4",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N"
+        },
+        {
+          "source": {
+            "name": "nvd"
+          },
+          "score": 6.1,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+        },
+        {
+          "source": {
+            "name": "redhat"
+          },
+          "score": 8.2,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N"
+        }
+      ],
+      "cwes": [
+        345
+      ],
+      "description": "Angular is a development platform for building mobile and desktop web applications using TypeScript/JavaScript and other languages. Prior to 20.3.27, 21.2.19, and 22.0.2, HttpTransferCache comma-joins repeated request parameters, allowing semantically distinct HttpClient requests to use the same transfer-cache key and reuse a wrong backend response. This issue is fixed in versions 20.3.27, 21.2.19, and 22.0.2.",
+      "recommendation": "Upgrade @angular/common to version 22.0.2, 21.2.19, 20.3.27",
+      "advisories": [
+        {
+          "url": "https://avd.aquasec.com/nvd/cve-2026-68945"
+        },
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-68945"
+        },
+        {
+          "url": "https://github.com/angular/angular"
+        },
+        {
+          "url": "https://github.com/angular/angular/commit/6867f77ec779a0a24f6339ad6c775f444202103c"
+        },
+        {
+          "url": "https://github.com/angular/angular/commit/948a8d6831e8920b54663ec79421da95210e0e35"
+        },
+        {
+          "url": "https://github.com/angular/angular/commit/a64e2883e9dc4abdac70209129be303de79e5b2b"
+        },
+        {
+          "url": "https://github.com/angular/angular/commit/a6c7fc5c13e6e494a4c9bd8e773b8d4b2a99b20c"
+        },
+        {
+          "url": "https://github.com/angular/angular/pull/68571"
+        },
+        {
+          "url": "https://github.com/angular/angular/security/advisories/GHSA-jhpw-976m-542j"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68945"
+        },
+        {
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-68945"
+        }
+      ],
+      "published": "2026-08-03T17:16:45+00:00",
+      "updated": "2026-08-11T18:13:35+00:00",
+      "affects": [
+        {
+          "ref": "26d45268-16ca-463f-8dfe-66b26988ab05",
+          "versions": [
+            {
+              "version": "14.2.12",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "4088cf34-4fe9-4bdd-ba05-7b9cfb8a6b55",
+          "versions": [
+            {
+              "version": "14.2.12",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-69151",
+      "source": {
+        "name": "ghsa",
+        "url": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "ghsa"
+          },
+          "score": 7.6,
+          "severity": "high",
+          "method": "CVSSv4",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N"
+        },
+        {
+          "source": {
+            "name": "nvd"
+          },
+          "score": 6.1,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+        },
+        {
+          "source": {
+            "name": "redhat"
+          },
+          "score": 8.1,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N"
+        }
+      ],
+      "cwes": [
+        79
+      ],
+      "description": "Angular is a development platform for building mobile and desktop web applications using TypeScript/JavaScript and other languages. Prior to 20.3.27, 21.2.19, and 22.0.1, the Angular compiler i18n pipeline permits i18n-onerror and other i18n-on event-handler attributes, allowing a lower-trust translation file to replace a static handler with executable JavaScript. This issue is fixed in versions 20.3.27, 21.2.19, and 22.0.1.",
+      "recommendation": "Upgrade @angular/compiler to version 22.0.1, 21.2.19, 20.3.27; Upgrade @angular/core to version 22.0.1, 21.2.19, 20.3.27",
+      "advisories": [
+        {
+          "url": "https://avd.aquasec.com/nvd/cve-2026-69151"
+        },
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-69151"
+        },
+        {
+          "url": "https://advisory.echohq.com/cve/CVE-2026-69151"
+        },
+        {
+          "url": "https://github.com/advisories/GHSA-jj27-h5hq-8x99"
+        },
+        {
+          "url": "https://github.com/angular/angular"
+        },
+        {
+          "url": "https://github.com/angular/angular/commit/417a4071a776464d549509ed3aec121dbd2fda5e"
+        },
+        {
+          "url": "https://github.com/angular/angular/commit/6c41f5ca01c0ae045fc7d929b72853a11eb55865"
+        },
+        {
+          "url": "https://github.com/angular/angular/pull/68821"
+        },
+        {
+          "url": "https://github.com/angular/angular/pull/69306"
+        },
+        {
+          "url": "https://github.com/angular/angular/security/advisories/GHSA-jj27-h5hq-8x99"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-69151"
+        },
+        {
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-69151"
+        }
+      ],
+      "published": "2026-08-03T17:16:45+00:00",
+      "updated": "2026-08-11T18:19:30+00:00",
+      "affects": [
+        {
+          "ref": "36186a77-53f7-4dd5-8b0d-70df41170bf3",
+          "versions": [
+            {
+              "version": "14.2.12",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "9c339b0c-259d-47ad-93d8-6fadadd61f3e",
+          "versions": [
+            {
+              "version": "14.2.12",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "d8b13dca-18b8-49b2-99d4-d629bd0a2e4e",
+          "versions": [
+            {
+              "version": "14.2.12",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "dcbedb6e-54e1-43d3-a8da-0b16fd977043",
+          "versions": [
+            {
+              "version": "14.2.12",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-88057",
+      "source": {
+        "name": "ghsa",
+        "url": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "ghsa"
+          },
+          "score": 5.3,
+          "severity": "medium",
+          "method": "CVSSv4",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N"
+        },
+        {
+          "source": {
+            "name": "nvd"
+          },
+          "score": 6.1,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+        },
+        {
+          "source": {
+            "name": "redhat"
+          },
+          "score": 5.4,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:N"
+        }
+      ],
+      "cwes": [
+        79
+      ],
+      "description": "Angular is a development platform for building mobile and desktop web applications using TypeScript/JavaScript and other languages. Prior to 20.3.28, 21.2.20, and 22.1.0, Angular's compiler and runtime in @angular/core and @angular/compiler could omit or select an incorrect sanitizer for security-sensitive directive host bindings because SecurityContext was derived from the declaring directive or component selector rather than the concrete host element. The mismatch is reachable through hostDirectives composition, inherited HostBinding declarations, createComponent with a custom hostElement or dynamic directives, SVG/MathML namespace elements, and tag-neutral selectors such as :not(...). Attacker-controlled href, src, action, xlink:href, or data values can therefore reach DOM attributes without Angular's built-in sanitizer and execute arbitrary JavaScript in the user's browser context. Applications unable to upgrade can use DomSanitizer.sanitize with SecurityContext.URL before assignment or restrict inputs to validated HTTP and HTTPS URL schemes. This issue is fixed in versions 20.3.28, 21.2.20, and 22.1.0.",
+      "recommendation": "Upgrade @angular/compiler to version 22.1.0, 21.2.20, 20.3.28; Upgrade @angular/core to version 22.1.0, 21.2.20, 20.3.28",
+      "advisories": [
+        {
+          "url": "https://avd.aquasec.com/nvd/cve-2026-88057"
+        },
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-88057"
+        },
+        {
+          "url": "https://github.com/angular/angular"
+        },
+        {
+          "url": "https://github.com/angular/angular/commit/2f96c8020f85ccb715a76de4b79a0c680c2c7264"
+        },
+        {
+          "url": "https://github.com/angular/angular/commit/6afe6fa781c2f0931f0aedd729b9884a8fe212ee"
+        },
+        {
+          "url": "https://github.com/angular/angular/commit/6caa298dee58319b2d674dc91364e26ffe3ecb2b"
+        },
+        {
+          "url": "https://github.com/angular/angular/issues/69550"
+        },
+        {
+          "url": "https://github.com/angular/angular/pull/69558"
+        },
+        {
+          "url": "https://github.com/angular/angular/releases/tag/v20.3.28"
+        },
+        {
+          "url": "https://github.com/angular/angular/releases/tag/v21.2.20"
+        },
+        {
+          "url": "https://github.com/angular/angular/releases/tag/v22.1.0"
+        },
+        {
+          "url": "https://github.com/angular/angular/security/advisories/GHSA-hh8m-fm6v-7cvg"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-88057"
+        },
+        {
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-88057"
+        }
+      ],
+      "published": "2026-09-10T19:17:41+00:00",
+      "updated": "2026-09-29T19:02:03+00:00",
+      "affects": [
+        {
+          "ref": "36186a77-53f7-4dd5-8b0d-70df41170bf3",
+          "versions": [
+            {
+              "version": "14.2.12",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "9c339b0c-259d-47ad-93d8-6fadadd61f3e",
+          "versions": [
+            {
+              "version": "14.2.12",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "d8b13dca-18b8-49b2-99d4-d629bd0a2e4e",
+          "versions": [
+            {
+              "version": "14.2.12",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "dcbedb6e-54e1-43d3-a8da-0b16fd977043",
+          "versions": [
+            {
+              "version": "14.2.12",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-88059",
+      "source": {
+        "name": "ghsa",
+        "url": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "ghsa"
+          },
+          "score": 4,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:L/I:N/A:N"
+        },
+        {
+          "source": {
+            "name": "nvd"
+          },
+          "score": 5.8,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:N/A:N"
+        },
+        {
+          "source": {
+            "name": "redhat"
+          },
+          "score": 4,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:L/I:N/A:N"
+        }
+      ],
+      "cwes": [
+        200,
+        524
+      ],
+      "description": "Angular is a development platform for building mobile and desktop web applications using TypeScript/JavaScript and other languages. Prior to 20.3.28, 21.2.20, and 22.1.1, Angular's @angular/common HttpTransferCache can cache an authenticated response when Server-Side Rendering (SSR) and hydration use a hierarchical HttpClient configured with withRequestsMadeViaParent. The child TransferCache evaluates an initially anonymous request before delegation, then a parent withInterceptors chain adds an Authorization header, cookie, or API token; although the parent cache skips the authenticated request, the child still stores the private response in TransferState serialized as JSON in the ng-state script. Exploitation requires provideClientHydration, child provideHttpClient delegation through withRequestsMadeViaParent, parent-level credential injection, and an SSR HTML response shared across users by a CDN, reverse proxy, or application cache. A later unauthenticated or unauthorized visitor can receive the cached HTML containing the earlier authenticated user's sensitive response data. Applications can mitigate by attaching credentials at the child, filtering sensitive endpoints with withHttpTransferCacheOptions, disabling transfer caching for sensitive routes, or marking personalized HTML private or no-store. This issue is fixed in versions 20.3.28, 21.2.20, and 22.1.1.",
+      "recommendation": "Upgrade @angular/common to version 22.1.1, 21.2.20, 20.3.28",
+      "advisories": [
+        {
+          "url": "https://avd.aquasec.com/nvd/cve-2026-88059"
+        },
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-88059"
+        },
+        {
+          "url": "https://github.com/angular/angular"
+        },
+        {
+          "url": "https://github.com/angular/angular/commit/c45028e44f5f3c1e0006eaccf86642deca51b2af"
+        },
+        {
+          "url": "https://github.com/angular/angular/commit/caf616670fd20d528aa69e0131cc17d60f0cc27d"
+        },
+        {
+          "url": "https://github.com/angular/angular/commit/e4c416c20a1cb222ce73d29c035452b257380c56"
+        },
+        {
+          "url": "https://github.com/angular/angular/issues/69777"
+        },
+        {
+          "url": "https://github.com/angular/angular/pull/69778"
+        },
+        {
+          "url": "https://github.com/angular/angular/releases/tag/v20.3.28"
+        },
+        {
+          "url": "https://github.com/angular/angular/releases/tag/v21.2.20"
+        },
+        {
+          "url": "https://github.com/angular/angular/releases/tag/v22.1.1"
+        },
+        {
+          "url": "https://github.com/angular/angular/security/advisories/GHSA-p297-fm68-3q8c"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-88059"
+        },
+        {
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-88059"
+        }
+      ],
+      "published": "2026-09-10T19:17:41+00:00",
+      "updated": "2026-09-29T21:09:15+00:00",
+      "affects": [
+        {
+          "ref": "26d45268-16ca-463f-8dfe-66b26988ab05",
+          "versions": [
+            {
+              "version": "14.2.12",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "4088cf34-4fe9-4bdd-ba05-7b9cfb8a6b55",
+          "versions": [
+            {
+              "version": "14.2.12",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GHSA-67mh-4wv8-2f99",
+      "source": {
+        "name": "ghsa",
+        "url": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "ghsa"
+          },
+          "score": 5.3,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:N/A:N"
+        }
+      ],
+      "description": "### Summary\n\nesbuild allows any websites to send any request to the development server and read the response due to default CORS settings.\n\n### Details\n\nesbuild sets `Access-Control-Allow-Origin: *` header to all requests, including the SSE connection, which allows any websites to send any request to the development server and read the response.\n\nhttps://github.com/evanw/esbuild/blob/df815ac27b84f8b34374c9182a93c94718f8a630/pkg/api/serve_other.go#L121\nhttps://github.com/evanw/esbuild/blob/df815ac27b84f8b34374c9182a93c94718f8a630/pkg/api/serve_other.go#L363\n\n**Attack scenario**:\n\n1. The attacker serves a malicious web page (`http://malicious.example.com`).\n1. The user accesses the malicious web page.\n1. The attacker sends a `fetch('http://127.0.0.1:8000/main.js')` request by JS in that malicious web page. This request is normally blocked by same-origin policy, but that's not the case for the reasons above.\n1. The attacker gets the content of `http://127.0.0.1:8000/main.js`.\n\nIn this scenario, I assumed that the attacker knows the URL of the bundle output file name. But the attacker can also get that information by\n\n- Fetching `/index.html`: normally you have a script tag here\n- Fetching `/assets`: it's common to have a `assets` directory when you have JS files and CSS files in a different directory and the directory listing feature tells the attacker the list of files\n- Connecting `/esbuild` SSE endpoint: the SSE endpoint sends the URL path of the changed files when the file is changed (`new EventSource('/esbuild').addEventListener('change', e => console.log(e.type, e.data))`)\n- Fetching URLs in the known file: once the attacker knows one file, the attacker can know the URLs imported from that file\n\nThe scenario above fetches the compiled content, but if the victim has the source map option enabled, the attacker can also get the non-compiled content by fetching the source map file.\n\n### PoC\n\n1. Download [reproduction.zip](https://github.com/user-attachments/files/18561484/reproduction.zip)\n2. Extract it and move to that directory\n1. Run `npm i`\n1. Run `npm run watch`\n1. Run `fetch('http://127.0.0.1:8000/app.js').then(r => r.text()).then(content => console.log(content))` in a different website's dev tools.\n\n![image](https://github.com/user-attachments/assets/08fc2e4d-e1ec-44ca-b0ea-78a73c3c40e9)\n\n### Impact\n\nUsers using the serve feature may get the source code stolen by malicious websites.",
+      "recommendation": "Upgrade esbuild to version 0.25.0",
+      "advisories": [
+        {
+          "url": "https://github.com/advisories/GHSA-67mh-4wv8-2f99"
+        },
+        {
+          "url": "https://github.com/evanw/esbuild"
+        },
+        {
+          "url": "https://github.com/evanw/esbuild/commit/de85afd65edec9ebc44a11e245fd9e9a2e99760d"
+        },
+        {
+          "url": "https://github.com/evanw/esbuild/security/advisories/GHSA-67mh-4wv8-2f99"
+        }
+      ],
+      "published": "2025-02-10T17:48:07+00:00",
+      "updated": "2025-02-10T17:48:08+00:00",
+      "affects": [
+        {
+          "ref": "pkg:npm/esbuild@0.15.5",
+          "versions": [
+            {
+              "version": "0.15.5",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
